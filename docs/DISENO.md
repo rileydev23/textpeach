@@ -1,6 +1,6 @@
 # Sistema de diseño de TextPeach
 
-<!-- peach-hijo: DISENO v1.0 -->
+<!-- peach-hijo: DISENO v1.1 -->
 > TextPeach comparte su sistema de diseño con las demás apps Peach (GitPeach, RestPeach): mismos colores,
 > componentes, atajos y tono, para que pasar de una a otra no cueste nada. Este documento aplica esas reglas a
 > TextPeach y agrega lo propio, marcado como **Propio de TextPeach**. Si cambias algo que también afecta a las
@@ -259,7 +259,7 @@ Unidad base de 2 px; valores habituales 2, 4, 6, 8, 10, 12, 14, 18.
 | `GridSplitter` | 4 px, `#3a3c42`. |
 | Pestaña de archivo | `Margin="10,5,4,5"`, 12 px, separador derecho de 1 px. |
 
-Esquinas: 3 px controles, 4 px tarjetas, 0 en segmentos y pestañas. Sin sombras ni degradados (salvo el logo).
+Esquinas: 3 px controles, 4 px tarjetas, 0 en segmentos y pestañas. Sin sombras ni degradados.
 
 ---
 
@@ -613,10 +613,12 @@ muestran su atajo en el tooltip.
   carpeta, `✎` editar, `⋯` más, `¶` espacios, `?` ayuda, `← →` historial, `↑ ↓` cambio anterior/siguiente.
   Símbolos de la estructura: `N` namespace, `C` clase, `I` interfaz, `S` struct, `E` enum, `R` record, `ƒ`
   función, `M` método, `P` propiedad, `#` título, `K` clave, `{}` selector, `T` tabla, `<>` elemento.
-- **Logo:** ciruela violeta (de `#3b3790` a `#c08ef0`, la mitad izquierda más oscura) con hoja verde y `</>`
-  blanco. Cada app Peach tiene su fruta y color para distinguirse en la barra de tareas. Va en `app.ico`,
-  `icon64.png` y `logo.png`; se muestra en la barra de título, "Acerca de" y los estados vacíos, **nunca** en la
-  barra de pestañas. Es el único lugar con degradados.
+- **Logo:** mosaico de 2×2 con tres piezas en tonos violeta (`#b795ff`, `#8f6fe0`, `#6c48c4`) y una hoja verde
+  (`#6cc070`) arriba a la derecha: las piezas forman `</>`. Colores planos, sin
+  degradados. Cada app Peach tiene su color y sus piezas para distinguirse en la barra de tareas; la hoja es lo
+  que las une.
+  Va en `app.ico`, `icon64.png` y `logo.png`; se muestra en la barra de título, "Acerca de" y los estados vacíos,
+  **nunca** en la barra de pestañas.
 - El nombre es **TextPeach**, una palabra, con T y P mayúsculas. Un fork debe usar otro nombre y logo.
 
 ---
